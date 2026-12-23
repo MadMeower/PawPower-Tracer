@@ -1,5 +1,23 @@
 # Paw Power Tracer 🐾⚡
 
+[Paw Power home](https://pawpower.cat-fi.com/) · [Battery](https://github.com/MadMeower/PawPower) · **Tracer** · [Display](https://github.com/MadMeower/PawPower-Display) · [Website](https://github.com/MadMeower/PawPower-Web)
+
+[![Buy Donut a treat](https://img.shields.io/badge/Buy_Donut_a_treat-FFCC75?style=for-the-badge)](https://catscifi.com/#treats)
+
+The standalone Tracer download below uses the read-only controller integration. The [combined project](https://github.com/MadMeower/PawPower/tree/esp32-s3/modules) has its own Tracer edition.
+
+[Download source ZIP](https://github.com/MadMeower/PawPower-Tracer/archive/refs/heads/main.zip) · [Revision history](https://github.com/MadMeower/PawPower-Tracer/commits/main/)
+
+![Local dashboard with simulated readings](dashboard.jpg)
+
+~~~text
+EPEVER Tracer ── RS-485 ── ESP32-S3 ── Wi-Fi ── Browser
+~~~
+
+Tracer 10415AN with an industrial ESP32-S3 board. See the wiring table below for connector details.
+
+**Source update** — Added the project links, sample dashboard and optional treat button. Firmware and device settings are unchanged.
+
 A local solar-charge-controller dashboard for an EPEVER Tracer, running on an ESP32-S3 with RS485. No Home Assistant, Raspberry Pi, or cloud account is required.
 
 I wanted a more useful way to see what my Tracer was doing. Paw Power reads the controller, serves its own web page, and keeps daily solar-generation totals and peaks on the ESP32. There is also Paw Ball, because watching the electrons should come with a game against my cat Donut.
